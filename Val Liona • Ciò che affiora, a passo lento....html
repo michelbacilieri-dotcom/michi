@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<!-- saved from url=(0073)https://6b17ff811c533dfac25c2e41-%2Dvisionary-belekoy-7eeee9.netlify.app/ -->
+<html lang="it"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Val Liona • Ciò che affiora, a passo lento...</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Val Liona • Ciò che affiora, a passo lento..._files/css2" rel="stylesheet">
+    <style>
+        :root {
+            --beige-carta: #DDD2BE;
+            --beige-chiaro: #EAE3D5;
+            --blu-ardesia: #54647B;
+            --blu-scuro: #3D4A5C;
+            --crema: #F7F4EE;
+            --testo: #2C3440;
+            --testo-chiaro: #F9F7F2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--beige-carta);
+            color: var(--testo);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: radial-gradient(rgba(84, 100, 123, 0.06) 1px, transparent 0);
+            background-size: 16px 16px;
+        }
+
+        .wrapper {
+            max-width: 540px;
+            margin: 0 auto;
+            background-color: var(--beige-carta);
+            min-height: 100vh;
+            box-shadow: 0 0 40px rgba(44, 52, 64, 0.12);
+            position: relative;
+        }
+
+        .cover-top {
+            padding: 28px 24px 10px;
+            text-align: center;
+            position: relative;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--blu-ardesia);
+            margin-bottom: 16px;
+        }
+
+        .brand-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .brand-logo svg {
+            width: 140px;
+            height: auto;
+        }
+
+        .brand-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 200;
+            font-size: 2.5rem;
+            letter-spacing: 0.28em;
+            color: var(--blu-ardesia);
+            margin-top: 4px;
+            padding-left: 0.28em;
+            line-height: 1;
+        }
+
+        .cover-quote {
+            font-style: italic;
+            font-size: 0.96rem;
+            color: var(--blu-ardesia);
+            max-width: 340px;
+            margin: 14px auto 18px;
+            line-height: 1.45;
+        }
+
+        .hero-slate {
+            background-color: var(--blu-ardesia);
+            color: var(--testo-chiaro);
+            border-radius: 46px 46px 0 0;
+            padding: 28px 24px 36px;
+            position: relative;
+            margin-top: 8px;
+        }
+
+        .hero-circle-wrap {
+            width: 230px;
+            height: 230px;
+            margin: 0 auto 22px;
+            border-radius: 50%;
+            padding: 7px;
+            background-color: var(--beige-carta);
+            box-shadow: 0 12px 28px rgba(26, 33, 43, 0.25);
+        }
+
+        .hero-circle-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .hero-intro {
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: var(--testo-chiaro);
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .hero-claim {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 1.15rem;
+            letter-spacing: 0.03em;
+            color: var(--beige-carta);
+            margin-top: 10px;
+        }
+
+        .main-content {
+            background-color: var(--crema);
+            border-radius: 36px 36px 0 0;
+            margin-top: -20px;
+            padding: 28px 20px 44px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-kicker {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--blu-ardesia);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--blu-ardesia);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+
+        .audio-card {
+            background-color: #FFFFFF;
+            border: 1.5px solid rgba(84, 100, 123, 0.2);
+            border-radius: 24px;
+            padding: 20px 18px;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(84, 100, 123, 0.08);
+        }
+
+        .lang-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin: 14px 0 18px;
+        }
+
+        .lang-btn {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 8px;
+            padding: 10px 12px;
+            border: 1.5px solid rgba(84, 100, 123, 0.35);
+            background-color: var(--crema);
+            color: var(--blu-scuro);
+            border-radius: 14px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: left;
+        }
+
+        .lang-btn:hover {
+            border-color: var(--blu-ardesia);
+            background-color: var(--beige-chiaro);
+        }
+
+        .lang-btn.active {
+            background-color: var(--blu-ardesia);
+            color: #FFFFFF;
+            border-color: var(--blu-ardesia);
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(84, 100, 123, 0.28);
+        }
+
+        .lang-flag {
+            font-size: 1.15rem;
+            line-height: 1;
+        }
+
+        .player-box {
+            background-color: var(--beige-chiaro);
+            border-radius: 16px;
+            padding: 14px;
+        }
+
+        .now-playing {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--blu-scuro);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        audio {
+            width: 100%;
+            height: 42px;
+            outline: none;
+        }
+
+        .transcript-toggle {
+            background: none;
+            border: none;
+            color: var(--blu-ardesia);
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-decoration: underline;
+            cursor: pointer;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .transcript-box {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px dashed rgba(84, 100, 123, 0.3);
+            font-size: 0.9rem;
+            color: var(--testo);
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .transcript-box.open {
+            display: block;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 24px;
+            padding: 20px 18px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(84, 100, 123, 0.14);
+        }
+
+        .btn-mappa {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background-color: var(--blu-ardesia);
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 14px 18px;
+            border-radius: 14px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-top: 14px;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-mappa:hover {
+            background-color: var(--blu-scuro);
+        }
+
+        .trail-arch {
+            border-radius: 120px 120px 20px 20px;
+            overflow: hidden;
+            height: 200px;
+            margin: 14px 0 16px;
+            border: 5px solid var(--beige-carta);
+        }
+
+        .trail-arch img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-top: 12px;
+        }
+
+        .feature-list li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 12px;
+            font-size: 0.93rem;
+        }
+
+        .feature-list li::before {
+            content: "•";
+            color: var(--blu-ardesia);
+            font-weight: 700;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .highlight-band {
+            background-color: var(--blu-ardesia);
+            color: var(--testo-chiaro);
+            border-radius: 24px;
+            padding: 22px 18px;
+            margin-bottom: 20px;
+        }
+
+        .highlight-band h2 {
+            color: var(--beige-carta);
+        }
+
+        .highlight-band p {
+            font-size: 0.92rem;
+            margin-bottom: 10px;
+        }
+
+        .highlight-band p:last-child {
+            margin-bottom: 0;
+        }
+
+        .map-frame {
+            display: block;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 5px solid var(--beige-carta);
+            margin: 14px 0 10px;
+            position: relative;
+        }
+
+        .map-frame img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .map-zoom {
+            position: absolute;
+            right: 10px;
+            bottom: 10px;
+            background-color: rgba(61, 74, 92, 0.88);
+            color: #FFFFFF;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+
+        .map-legend {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            font-size: 0.82rem;
+            color: var(--blu-scuro);
+            margin-bottom: 14px;
+        }
+
+        .map-legend li {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend-pin {
+            width: 12px;
+            height: 12px;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            background-color: #C8323C;
+            display: inline-block;
+        }
+
+        .legend-line {
+            width: 20px;
+            height: 3px;
+            border-radius: 2px;
+            display: inline-block;
+        }
+
+        .totem-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 14px;
+        }
+
+        .totem-point {
+            background-color: var(--beige-chiaro);
+            border-radius: 14px;
+            padding: 12px 8px;
+            text-align: center;
+            font-size: 0.8rem;
+            line-height: 1.35;
+            color: var(--blu-scuro);
+        }
+
+        .totem-point span {
+            display: block;
+            font-size: 1.3rem;
+            margin-bottom: 4px;
+        }
+
+        .souvenir-steps {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 6px 0 18px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.78rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--blu-ardesia);
+        }
+
+        .souvenir-steps .sep {
+            opacity: 0.5;
+        }
+
+        .souvenir-item {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            padding: 16px 0;
+            border-top: 1px dashed rgba(84, 100, 123, 0.3);
+        }
+
+        .souvenir-steps + .souvenir-item {
+            border-top: none;
+            padding-top: 4px;
+        }
+
+        .souvenir-item.stacked {
+            display: block;
+        }
+
+        .souvenir-media {
+            flex: 0 0 108px;
+            width: 108px;
+            height: 108px;
+            border-radius: 50%;
+            padding: 5px;
+            background-color: var(--beige-carta);
+        }
+
+        .souvenir-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .souvenir-media.sticker {
+            border-radius: 54px 54px 14px 14px;
+            background-color: transparent;
+            padding: 0;
+        }
+
+        .souvenir-media.sticker img {
+            object-fit: contain;
+            border-radius: 0;
+        }
+
+        .souvenir-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--blu-ardesia);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            line-height: 1.2;
+        }
+
+        .souvenir-name small {
+            display: block;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            font-size: 0.78rem;
+            text-transform: none;
+            letter-spacing: 0;
+            color: var(--blu-scuro);
+            opacity: 0.8;
+            margin: 2px 0 6px;
+        }
+
+        .souvenir-text p {
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+
+        .cavagno-photo {
+            border-radius: 120px 120px 20px 20px;
+            overflow: hidden;
+            height: 180px;
+            margin: 4px 0 12px;
+            border: 5px solid var(--beige-carta);
+        }
+
+        .cavagno-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .cavagno-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px 12px;
+            margin-top: 10px;
+            font-size: 0.84rem;
+        }
+
+        .cavagno-list li {
+            position: relative;
+            padding-left: 16px;
+        }
+
+        .cavagno-list li::before {
+            content: "•";
+            color: var(--blu-ardesia);
+            font-weight: 700;
+            position: absolute;
+            left: 2px;
+        }
+
+        .souvenir-quote {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--blu-ardesia);
+            text-align: center;
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px dashed rgba(84, 100, 123, 0.3);
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 12px 20px 24px;
+            font-size: 0.8rem;
+            color: var(--blu-ardesia);
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- COPERTINA COORDINATA ALLA BROCHURE -->
+    <header class="cover-top">
+        <div class="location-pill">
+            <span>📍 Colli Berici • Vicenza</span>
+        </div>
+
+        <div class="brand-logo" aria-label="Val Liona">
+            <img src="./Val Liona • Ciò che affiora, a passo lento..._files/logo-valliona.png" alt="Logo Val Liona" style="width:170px;height:auto;display:block;">
+        </div>
+
+        <p class="cover-quote">
+            “Alcuni luoghi non chiedono di essere attraversati, ma ascoltati.<br>
+            Qui ogni sentiero è un invito a restare.”
+        </p>
+    </header>
+
+    <section class="hero-slate">
+        <div class="hero-circle-wrap">
+            <img src="./Val Liona • Ciò che affiora, a passo lento..._files/copertina-valliona.jpg" alt="Vigneti e colline della Val Liona">
+        </div>
+        <p class="hero-intro">
+            Ci troviamo nel cuore dei <strong>Colli Berici</strong>, in provincia di Vicenza. Una conca verde e raccolta dove l’acqua ha disegnato i profili, l’agricoltura ha dato forma ai campi e i piccoli centri custodiscono storie antiche.
+        </p>
+        <p class="hero-claim">Ciò che affiora, a passo lento...</p>
+    </section>
+
+    <!-- CONTENUTI INTERATTIVI DELLA PANCHINA -->
+    <main class="main-content">
+
+        <!-- 1. AUDIO DI BENVENUTO IN 7 LINGUE -->
+        <section class="audio-card">
+            <span class="section-kicker">Audio guida di benvenuto</span>
+            <h2>🎧 Ascolta la valle</h2>
+            <p style="font-size: 0.92rem; color: #4A5568;">
+                Scegli la tua lingua per ascoltare il messaggio di benvenuto in Val Liona:
+            </p>
+
+            <div class="lang-grid" id="lang-grid">
+                <button class="lang-btn active" onclick="selezionaLingua('it', this)">
+                    <span class="lang-flag">🇮🇹</span> Italiano
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('vec', this)">
+                    <span class="lang-flag">🦁</span> Veneto
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('en', this)">
+                    <span class="lang-flag">🇬🇧</span> English
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('de', this)">
+                    <span class="lang-flag">🇩🇪</span> Deutsch
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('fr', this)">
+                    <span class="lang-flag">🇫🇷</span> Français
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('es', this)">
+                    <span class="lang-flag">🇪🇸</span> Español
+                </button>
+                <button class="lang-btn" onclick="selezionaLingua('cs', this)">
+                    <span class="lang-flag">🇨🇿</span> Čeština
+                </button>
+            </div>
+
+            <div class="player-box">
+                <div class="now-playing">
+                    <span id="track-title">🇮🇹 Benvenuto in Val Liona (Italiano)</span>
+                </div>
+                <audio id="audio-player" controls="" preload="metadata">
+                    <source id="audio-source" src="Val Liona - audio italiano.m4a" type="audio/mp4">
+                    Il tuo browser non supporta la riproduzione audio.
+                </audio>
+                <button class="transcript-toggle" onclick="toggleTesto()">Leggi il testo dell'audio</button>
+                <div class="transcript-box" id="transcript-box">
+                    “Fermati qui, siediti e respira. Davanti a te si apre la Val Liona, un abbraccio verde tra i Colli Berici dove il tempo rallenta...”
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. POSIZIONE DELLA PANCHINA -->
+        <section class="card">
+            <span class="section-kicker">La tua sosta</span>
+            <h2>📍 Dove ti trovi</h2>
+            <p style="font-size: 0.94rem;">
+                Sei lungo gli itinerari della <strong>Val Liona</strong>, tra boschi, vigneti e contrade storiche dei Colli Berici.
+            </p>
+            <a class="btn-mappa" href="https://www.google.com/maps/search/?api=1&amp;query=45.4125,11.4912" target="_blank" rel="noopener">
+                Apri posizione su Google Maps
+            </a>
+        </section>
+
+        <!-- 3. COSA TROVI NELLA ZONA -->
+        <section class="card">
+            <span class="section-kicker">Una valle che si svela per gradi</span>
+            <h2>🌿 Cosa puoi scoprire qui</h2>
+
+            <div class="trail-arch">
+                <img src="./Val Liona • Ciò che affiora, a passo lento..._files/sentiero-valliona.jpg" alt="Sentiero panoramico in Val Liona">
+            </div>
+
+            <p style="font-size: 0.93rem;">
+                Chi passa di fretta vede solo campi coltivati e colline. Chi si ferma scopre un mosaico sorprendente:
+            </p>
+
+            <ul class="feature-list">
+                <li><strong>L’acqua che guida:</strong> oltre trenta fontane, rogge e antichi opifici idraulici come la <em>Fontana delle Belle Donne</em>, il <em>Mulino Dugo Tessari</em> e il <em>Buso de Calto</em>.</li>
+                <li><strong>La pietra e la roccia:</strong> ripari preistorici del <em>Cuoléto de Nadale</em>, i laghetti ipogei della <em>Grotta di San Gottardo</em> e il teatro monolitico di David Chipperfield alla <em>Cava Arcari</em>.</li>
+                <li><strong>Architetture del passato:</strong> <em>Villa del Ferro</em>, <em>Villa Dolfin</em> a Campolongo, pievi e campanili in pietra tra San Germano dei Berici e Grancona.</li>
+                <li><strong>Memoria viva e sapori:</strong> il <em>Museo della Civiltà Contadina</em> a Grancona, il <em>Museo della Pietra</em> a Zovencedo, l’olio, i vini dei colli e i <em>Gargati di Val Liona De.Co.</em></li>
+            </ul>
+        </section>
+
+        <!-- 4. CAMBIARE PASSO -->
+        <section class="highlight-band">
+            <span class="section-kicker" style="color: var(--beige-carta);">A piedi e in bicicletta</span>
+            <h2>Cambiare passo per vedere davvero</h2>
+            <p>
+                <strong>Il fondovalle in bici ed e-bike:</strong> un asse dolce e continuo che collega le frazioni principali tra campi, rogge e punti di sosta attrezzati.
+            </p>
+            <p>
+                <strong>I versanti a piedi:</strong> lungo gli anelli storici come il <em>Sentiero Val Liona</em>, il <em>Sentiero di San Germano</em>, il <em>Sentiero di Campolongo</em>, il <em>Sentiero del Donatore</em> e il <em>Sentiero dei Frati</em>.
+            </p>
+        </section>
+
+        <!-- 5. EL TABEÒN: I TOTEM INFORMATIVI -->
+        <section class="card">
+            <span class="section-kicker">El Tabeòn • Informazione diffusa</span>
+            <h2>🪧 I totem della Val Liona</h2>
+            <p style="font-size: 0.93rem;">
+                Lungo il territorio trovi dei <strong>totem informativi</strong>, collocati nei punti nevralgici dove si incontrano i sentieri pedonali e i percorsi ciclabili. Sono pensati come bussole del paesaggio: ti aiutano a orientarti e a scegliere la prossima tappa.
+            </p>
+
+            <a class="map-frame" href="https://6b17ff811c533dfac25c2e41--visionary-belekoy-7eeee9.netlify.app/mappa-totem-valliona-hd.jpg" target="_blank" rel="noopener" aria-label="Apri la mappa dei totem a tutto schermo">
+                <img src="./Val Liona • Ciò che affiora, a passo lento..._files/mappa-totem-valliona.jpg" alt="Mappa della Val Liona con i sentieri e la posizione dei totem informativi" loading="lazy">
+                <span class="map-zoom">🔍 Ingrandisci</span>
+            </a>
+
+            <ul class="map-legend">
+                <li><span class="legend-pin"></span> Totem informativo</li>
+                <li><span class="legend-line" style="background-color: #7A1F1F;"></span> Confine della Val Liona</li>
+                <li><span class="legend-line" style="background: linear-gradient(90deg, #3D6FD9, #E0543A, #6BBF3A);"></span> Sentieri e ciclabili</li>
+            </ul>
+
+            <p style="font-size: 0.93rem;">Su ogni totem trovi:</p>
+            <div class="totem-points">
+                <div class="totem-point"><span>🗺️</span>Mappe e itinerari</div>
+                <div class="totem-point"><span>⛪</span>Luoghi d’interesse</div>
+                <div class="totem-point"><span>🧺</span>Attività locali</div>
+            </div>
+        </section>
+
+        <!-- 6. RICORDI DA PORTARE CON SÉ -->
+        <section class="card">
+            <span class="section-kicker">Un piccolo frammento da portare con te</span>
+            <h2>🎁 Porta con te la Val Liona</h2>
+            <p style="font-size: 0.93rem; margin-bottom: 12px;">
+                Ogni percorso lascia un ricordo, ogni scoperta merita di essere custodita. Lungo il cammino puoi trovare tre oggetti nati dallo stesso segno grafico della valle.
+            </p>
+
+            <div class="souvenir-steps">
+                <span>Scopri</span><span class="sep">›</span><span>Condividi</span><span class="sep">›</span><span>Porta con te</span>
+            </div>
+
+            <div class="souvenir-item">
+                <div class="souvenir-media">
+                    <img src="./Val Liona • Ciò che affiora, a passo lento..._files/piastrella-valliona.jpg" alt="La Piàstrela: tessera in pietra con il logo della Val Liona" loading="lazy">
+                </div>
+                <div class="souvenir-text">
+                    <div class="souvenir-name">La Piàstrela<small>la piastrella • un ricordo da conquistare</small></div>
+                    <p>Una tessera in <strong>Pietra Gialla di Vicenza</strong> con il logo della Val Liona, donata dal Comune a chi completa un itinerario e condivide sui social un contenuto dedicato al territorio.</p>
+                </div>
+            </div>
+
+            <div class="souvenir-item stacked">
+                <div class="cavagno-photo">
+                    <img src="./Val Liona • Ciò che affiora, a passo lento..._files/cavagno-valliona.jpg" alt="El Cavàgno: cestino da picnic con prodotti tipici sulla mappa della Val Liona" loading="lazy">
+                </div>
+                <div class="souvenir-text">
+                    <div class="souvenir-name">El Cavàgno<small>il paniere • i sapori del territorio</small></div>
+                    <p>Un cestino da picnic che puoi acquistare nelle <strong>attività locali</strong>, con una selezione di prodotti tipici a km 0 forniti dalle realtà del territorio, in collaborazione con il Comune.</p>
+                    <ul class="cavagno-list">
+                        <li>Vino dei Colli Berici</li>
+                        <li>Olio extravergine</li>
+                        <li>Formaggi locali</li>
+                        <li>Salumi artigianali</li>
+                        <li>Miele</li>
+                        <li>Confetture</li>
+                        <li>Pane e prodotti da forno</li>
+                        <li>Dolci della tradizione</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="souvenir-item">
+                <div class="souvenir-media sticker">
+                    <img src="./Val Liona • Ciò che affiora, a passo lento..._files/sticker-valliona.png" alt="Adesivo della Val Liona con la scritta: Beo chive. Ma sito mai stà en Val Liona?" loading="lazy">
+                </div>
+                <div class="souvenir-text">
+                    <div class="souvenir-name">Lo sticker<small>l’adesivo • un’identità da condividere</small></div>
+                    <p>Il nuovo logo della valle diventa un <strong>adesivo promozionale</strong>, con un motto in dialetto: <em>“Beo chive. Ma sito mai stà en Val Liona?”</em> Attaccalo dove vuoi e porta la Val Liona in giro con te.</p>
+                </div>
+            </div>
+
+            <p class="souvenir-quote">
+                “Il ricordo di un territorio passa anche per lo stomaco: attraverso i suoi sapori, i suoi prodotti e le persone che li custodiscono.”
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        Val Liona • Colli Berici (VI) • Ciò che affiora, a passo lento
+    </footer>
+
+</div>
+
+<script>
+    const tracce = {
+        it: {
+            file: "Val Liona - audio italiano.m4a",
+            titolo: "🇮🇹 Benvenuto in Val Liona (Italiano)",
+            testo: "“Fermati qui, siediti e respira. Davanti a te si apre la Val Liona, un abbraccio verde tra i Colli Berici dove il tempo rallenta. Guarda le linee morbide delle colline, i vigneti baciati dal sole e i sentieri silenziosi. Questa terra autentica profuma di storia, vento e tradizione. Ogni scorcio è una poesia scritta dalla natura, un rifugio segreto lontano dal rumore del mondo. Lascia che lo sguardo si perda all'orizzonte e senti la magia di questo luogo. Non sei solo un visitatore: oggi sei parte di questa bellezza. Benvenuto nel cuore vivo della nostra valle.”"
+        },
+        vec: {
+            file: "Val liona Veneto.m4a",
+            titolo: "🦁 Benvegnùo in Val Liona (Veneto)",
+            testo: "“Fermate qua, sentate zo e tira el fià. Davanti a ti se verze la Val Liona, un braso verdo in meso ai Coli Berici, dove el tempo el va pian. Varda le linee dolsi de le coline, le vigne basà dal sol e i sentieri quieti. Sta tera genuina la sa da storia, vento e tradision. Ogni vista l'è na poesia scrita da la natura, un canton scondesto lontan dal casin del mondo. Lassa che i oci i se perda fin là in fondo e senti la magia de sto posto. Non te sì solo un foresto: incò te sì parte de sta belessa. Benvegnùo intel cor vivo de la nostra vale.”"
+        },
+        en: {
+            file: "Valliona inglese.m4a",
+            titolo: "🇬🇧 Welcome to Val Liona (English)",
+            testo: "“Stop right here, sit down, and breathe. Before you opens Val Liona, a green embrace nestled in the Berici Hills where time slows down. Look at the gentle curves of the hills, the sun-kissed vineyards, and the quiet trails. This authentic land smells of history, wind, and tradition. Every view is a poem written by nature, a secret refuge far from the noise of the world. Let your gaze wander to the horizon and feel the magic of this place. You are not just a visitor: today you are part of this beauty. Welcome to the living heart of our valley.”"
+        },
+        de: {
+            file: "Val Liona - Deutsch.m4a",
+            titolo: "🇩🇪 Willkommen im Val Liona (Deutsch)",
+            testo: "“Halte hier an, setz dich hin und atme tief durch. Vor dir erstreckt sich das Lionatal, eine grüne Umarmung inmitten der Berici-Hügel, wo die Zeit langsamer vergeht. Betrachte die sanften Konturen der Hügel, die sonnenverwöhnten Weinberge und die stillen Wege. Diese authentische Landschaft duftet nach Geschichte, Wind und Tradition. Jeder Ausblick ist ein Gedicht, geschrieben von der Natur, ein geheimer Zufluchtsort fernab vom Lärm der Welt. Lass deinen Blick zum Horizont schweifen und spüre den Zauber dieses Ortes. Du bist nicht nur ein Besucher: Heute bist du Teil dieser Schönheit. Willkommen im lebendigen Herzen unseres Tals.”"
+        },
+        fr: {
+            file: "Val liona Francese.m4a",
+            titolo: "🇫🇷 Bienvenue en Val Liona (Français)",
+            testo: "“Arrête-toi ici, assieds-toi et respire. Devant toi s'ouvre la Val Liona, une étreinte verte au cœur des monts Berici où le temps ralentit. Regarde les courbes douces des collines, les vignobles baignés de soleil et les sentiers silencieux. Cette terre authentique respire l'histoire, le vent et la tradition. Chaque panorama est un poème écrit par la nature, un refuge secret loin du bruit du monde. Laisse ton regard se perdre à l'horizon et ressens la magie de ce lieu. Tu n'es pas qu'un simple visiteur : aujourd'hui, tu fais partie de cette beauté. Bienvenue au cœur vivant de notre vallée.”"
+        },
+        es: {
+            file: "Val Liona - audio spagnolo.m4a",
+            titolo: "🇪🇸 Bienvenido a Val Liona (Español)",
+            testo: "“Detente aquí, siéntate y respira. Ante ti se abre el Val Liona, un abrazo verde entre las colinas Berici donde el tiempo va más despacio. Mira las líneas suaves de las colinas, los viñedos besados por el sol y los senderos silenciosos. Esta tierra auténtica huele a historia, viento y tradición. Cada rincón es un poema escrito por la naturaleza, un refugio secreto lejos del ruido del mundo. Deja que tu mirada se pierda en el horizonte y sienta la magia de este lugar. No eres solo un visitante: hoy eres parte de esta belleza. Bienvenido al corazón vivo de nuestro valle.”"
+        },
+        cs: {
+            file: "Val Liona- Ceco 2.m4a",
+            titolo: "🇨🇿 Vítejte ve Val Liona (Čeština)",
+            testo: "“Zastav se tady, posaď se a zhluboka se nadechni. Před tebou se otevírá Val Liona, zelené objetí v kopcích Berici, kde se čas zpomaluje. Podívej se na jemné linie kopců, vinice políbené sluncem a tiché stezky. Tato autentická země voní historií, větrem a tradicí. Každý výhled je básní napsanou přírodou, tajným útočištěm daleko od hluku světa. Nech svůj pohled zabloudit k obzoru a vnímej kouzlo tohoto místa. Nejsi jen návštěvník: dnes jsi součástí této krásy. Vítej v živém srdci našeho údolí.”"
+        }
+    };
+
+    function selezionaLingua(codice, bottone) {
+        const dati = tracce[codice];
+        if (!dati) return;
+
+        document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+        bottone.classList.add('active');
+
+        document.getElementById('track-title').textContent = dati.titolo;
+        document.getElementById('transcript-box').textContent = dati.testo;
+
+        const player = document.getElementById('audio-player');
+        const source = document.getElementById('audio-source');
+        source.src = encodeURI(dati.file);
+        player.load();
+        player.play().catch(() => {});
+    }
+
+    function toggleTesto() {
+        const box = document.getElementById('transcript-box');
+        box.classList.toggle('open');
+    }
+</script>
+
+
+<script async="" src="./Val Liona • Ciò che affiora, a passo lento..._files/ar" data-netlify-deploy-id="6b17ff811c533dfac25c2e41" data-netlify-site-id="6e9fbbe3-9830-46e8-a2c2-4c8cc307cfb9" data-agent-runner-id="6b17e743f13e17b6759012f9"></script>
+<script async="" src="./Val Liona • Ciò che affiora, a passo lento..._files/hud" data-nf-variant="owner-private" data-netlify-site-id="6e9fbbe3-9830-46e8-a2c2-4c8cc307cfb9" data-app-host="app.netlify.com"></script>
+<iframe id="nl-hud-frame" title="Netlify" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 573px; height: 78px; clip-path: path(&quot;M 3 3 H 560 V 65 H 3 Z&quot;);" data-nl-ready="1" src="./Val Liona • Ciò che affiora, a passo lento..._files/saved_resource.html"></iframe></body></html>
